@@ -17,14 +17,40 @@
     "title": "About us",
     "subtitle": "A professional approach to your wellbeing",
     "body": "Move & Muscle Therapy is a therapeutic practice dedicated to improving our patients' quality of life. We combine modern manual techniques with a holistic approach — from acute injuries to chronic pain and prevention. Every treatment is individually tailored to your needs.",
-    "therapistName": "Luka Tomić",
-    "therapistTitle": "MSc, Kinesitherapeut",
     "yearsLabel": "years of experience",
     "yearsValue": "8+",
     "certLabel": "certificates",
     "certValue": "10",
     "clientsLabel": "satisfied clients",
-    "clientsValue": "500+"
+    "clientsValue": "500+",
+    "team": {
+      "title": "Our team",
+      "members": {
+        "luka": {
+          "name": "Luka Tomić",
+          "role": "MSc, Kinesitherapeut",
+          "bio": "Founder of Move & Muscle Therapy. With 8+ years of experience and 10 certifications, he combines dry needling, chiropractic, hijama and electrotherapy to help patients get rid of pain and regain full mobility — from acute injuries to chronic pain.",
+          "tags": [
+            "Dry needling",
+            "Chiropractic",
+            "Hijama",
+            "Electrotherapy"
+          ]
+        },
+        "zile": {
+          "name": "Slobodan Živković",
+          "nickname": "“Žile”",
+          "role": "Massage & cupping therapist",
+          "bio": "Žile specialises in relaxation, sports and therapeutic massage, as well as cupping therapy. His work focuses on relieving muscle tension, improving mobility and supporting recovery after physical exertion. He tailors every treatment to the individual needs of each client.",
+          "tags": [
+            "Relaxation massage",
+            "Sports massage",
+            "Therapeutic massage",
+            "Cupping"
+          ]
+        }
+      }
+    }
   },
   "services": {
     "title": "Our services",
