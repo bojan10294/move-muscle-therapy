@@ -2,6 +2,7 @@ import { useTranslations, useLocale } from "next-intl";
 import { Star, ExternalLink } from "lucide-react";
 import SectionWrapper from "@/components/ui/SectionWrapper";
 import { testimonials } from "@/lib/data/testimonials";
+import { GOOGLE_RATING, GOOGLE_REVIEW_COUNT } from "@/lib/site";
 
 const GOOGLE_MAPS_URL =
   "https://www.google.com/maps/place/Move+%26+Muscle+Therapy/@43.9020031,20.3803448,17z/data=!4m8!3m7!1s0x763ee02258f4e83:0xdba8d812408c57b7!8m2!3d43.9020031!4d20.3803448!9m1!1b1!16s%2Fg%2F11wjfy0py7?entry=ttu&g_ep=EgoyMDI2MDMyOS4wIKXMDSoASAFQAw%3D%3D";
@@ -39,7 +40,7 @@ export default function Testimonials() {
           </h2>
           <div className="inline-flex items-center gap-4 rounded-2xl border border-amber-200 bg-amber-50 px-6 py-4 dark:border-amber-900/50 dark:bg-amber-900/20">
             <div className="text-left">
-              <p className="text-4xl font-bold text-[var(--color-dark)]" style={{ fontFamily: "var(--font-playfair), serif" }}>5.0</p>
+              <p className="text-4xl font-bold text-[var(--color-dark)]" style={{ fontFamily: "var(--font-playfair), serif" }}>{GOOGLE_RATING}</p>
               <div className="mt-1 flex gap-0.5">
                 {Array.from({ length: 5 }).map((_, i) => (
                   <Star key={i} size={16} className="fill-amber-400 text-amber-400" />
@@ -48,8 +49,10 @@ export default function Testimonials() {
             </div>
             <div className="h-10 w-px bg-amber-200 dark:bg-amber-900/50" />
             <div className="text-left">
-              <p className="text-sm font-semibold text-slate-700 dark:text-slate-200">121 recenzija</p>
-              <p className="text-xs text-slate-500 dark:text-slate-400">Google recenzije</p>
+              <p className="text-sm font-semibold text-slate-700 dark:text-slate-200">
+                {t("reviewCount", { count: GOOGLE_REVIEW_COUNT })}
+              </p>
+              <p className="text-xs text-slate-500 dark:text-slate-400">{t("reviewSource")}</p>
             </div>
           </div>
         </div>

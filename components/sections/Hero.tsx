@@ -3,8 +3,7 @@
 import { motion, type Variants } from "framer-motion";
 import { useTranslations } from "next-intl";
 import WhatsAppIcon from "@/components/ui/WhatsAppIcon";
-
-const WHATSAPP_URL = "https://wa.me/381616898101";
+import { WHATSAPP_URL } from "@/lib/site";
 
 const container: Variants = {
   hidden: {},
@@ -43,13 +42,21 @@ export default function Hero() {
             Move & Muscle Therapy · Čačak
           </motion.span>
 
-          <motion.h1
-            variants={item}
-            className="mb-6 text-4xl font-bold leading-tight text-white sm:text-5xl lg:text-6xl"
+          {/* Not animated: the H1 is the LCP element and must be visible before hydration */}
+          <h1
+            className="mb-4 text-4xl font-bold leading-tight text-white sm:text-5xl lg:text-6xl"
             style={{ fontFamily: "var(--font-playfair), serif" }}
           >
             {t("headline")}
-          </motion.h1>
+          </h1>
+
+          <motion.p
+            variants={item}
+            className="mb-4 text-xl font-medium text-teal-300 sm:text-2xl"
+            style={{ fontFamily: "var(--font-playfair), serif" }}
+          >
+            {t("tagline")}
+          </motion.p>
 
           <motion.p
             variants={item}

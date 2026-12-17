@@ -1,4 +1,8 @@
 {
+  "home": {
+    "metaTitle": "Kiropraktika, masaža i kineziterapija u Čačku | Move & Muscle Therapy",
+    "metaDescription": "Move & Muscle Therapy, Čačak: kiropraktika, manuelna terapija, kineziterapija, dry needling, hidžama, cupping i masaže. Zakažite putem WhatsApp-a ili telefonom."
+  },
   "nav": {
     "about": "O nama",
     "services": "Usluge",
@@ -8,10 +12,11 @@
     "book": "Zakaži"
   },
   "hero": {
-    "headline": "Vaš put ka zdravlju počinje ovde",
-    "subheadline": "Stručne terapeutske usluge u Čačku — kiropraktika, hidžama, dry needling, masaže, i mnogo više.",
+    "headline": "Kiropraktika, masaža i kineziterapija u Čačku",
+    "subheadline": "Stručne terapeutske usluge u Čačku: kiropraktika, manuelna terapija, dry needling, hidžama, cupping, masaže i još mnogo toga.",
     "cta": "Zakaži tretman",
-    "services": "Naše usluge ↓"
+    "services": "Naše usluge ↓",
+    "tagline": "Vaš put ka zdravlju počinje ovde"
   },
   "about": {
     "title": "O ordinaciji",
@@ -28,7 +33,7 @@
       "members": {
         "luka": {
           "name": "Luka Tomić",
-          "role": "Master profesora sporta, Kinezi terapeut",
+          "role": "Master profesor sporta, kineziterapeut",
           "bio": "Osnivač Move & Muscle Therapy. Sa više od 8 godina iskustva i 10 sertifikata, kombinuje dry needling, kiropraktiku, hidžamu, elektroterapiju, masažu i cupping kako bi pacijentima pomogao da se oslobode bola i vrate punoj pokretljivosti — od akutnih povreda do hronične boli.",
           "tags": [
             "Dry needling",
@@ -45,7 +50,7 @@
           "role": "Maser i cupping terapeut",
           "bio": "Žile se bavi relaksacionim, sportskim i terapeutskim masažama, kao i cupping terapijom. Njegov rad usmeren je na smanjenje mišićne napetosti, poboljšanje pokretljivosti i oporavak nakon fizičkog napora. Individualnim pristupom prilagođava tehnike tretmana potrebama svakog klijenta.",
           "tags": [
-            "Relax masaža",
+            "Relaks masaža",
             "Sportska masaža",
             "Terapeutska masaža",
             "Cupping"
@@ -57,37 +62,54 @@
   "services": {
     "title": "Naše usluge",
     "subtitle": "Svaki tretman je prilagođen vašim potrebama",
+    "more": "Saznaj više",
+    "chiropractic": {
+      "name": "Kiropraktika",
+      "description": "Manuelne tehnike mobilizacije i manipulacije kičme i zglobova za manje bola i bolju pokretljivost."
+    },
+    "manualTherapy": {
+      "name": "Manuelna terapija",
+      "description": "Tehnike rukama za zglobove, mišiće i fasciju koje smanjuju bol i vraćaju pokretljivost."
+    },
+    "kinesitherapy": {
+      "name": "Kineziterapija",
+      "description": "Individualni program terapijskih vežbi za oporavak posle povrede, jačanje i bolje držanje tela."
+    },
     "dryNeedling": {
       "name": "Dry Needling",
-      "description": "Precizna tehnika iglanja mišićnih okidačkih tačaka za otklanjanje bola, poboljšanje pokretljivosti i ubrzanje oporavka."
+      "description": "Precizna tehnika iglanja mišićnih okidačkih tačaka za otklanjanje bola, poboljšanje pokretljivosti i brži oporavak."
     },
-    "hijamaWet": {
-      "name": "Hidžama — mokra",
-      "description": "Tradicionalna terapija mokrim kupingom koja stimuliše cirkulaciju i pomaže u detoksikaciji organizma."
+    "hijama": {
+      "name": "Hidžama",
+      "description": "Tradicionalna terapija mokrim kupingom: vakuumske čašice uz plitke površinske zareze na koži."
     },
-    "hijamaDry": {
-      "name": "Hidžama — suva",
-      "description": "Suvi kuping masažom za opuštanje mišića, poboljšanje protoka krvi i smanjenje napetosti."
+    "cupping": {
+      "name": "Cupping terapija",
+      "description": "Vakuumske čašice bez zareza na koži za opuštanje mišića, manje napetosti i bolju prokrvljenost tkiva."
+    },
+    "flossing": {
+      "name": "Flossing terapija",
+      "description": "Elastična kompresivna traka oko zgloba ili mišića uz pokrete, za bolju pokretljivost i manje bola."
     },
     "therapeuticMassage": {
       "name": "Terapeutska masaža",
       "description": "Dubinska masaža usmerena na rešavanje specifičnih mišićnih problema, povreda i hroničnih bolova."
     },
-    "relaxMassage": {
-      "name": "Relax masaža",
-      "description": "Opuštajuća celotelesna masaža za smanjenje stresa, poboljšanje sna i obnovu energije."
+    "sportsMassage": {
+      "name": "Sportska masaža",
+      "description": "Za sportiste i rekreativce: priprema pred napor i brži oporavak posle treninga i takmičenja."
     },
-    "chiropractic": {
-      "name": "Kiropraktika",
-      "description": "Manuelne manipulacije kičmenog stuba i zglobova za korekciju poravnanja i olakšanje bola."
+    "relaxMassage": {
+      "name": "Relaks masaža",
+      "description": "Opuštajuća masaža celog tela za smanjenje stresa, bolji san i obnovu energije."
     },
     "pressureBoots": {
       "name": "Pressure boots",
-      "description": "Pneumatska kompresija nogu za ubrzani oporavak mišića, smanjenje otoka i poboljšanje cirkulacije."
+      "description": "Pneumatska kompresija nogu za brži oporavak mišića, smanjenje otoka i bolju cirkulaciju."
     },
     "electrotherapy": {
       "name": "Elektroterapija",
-      "description": "Terapija elektrimalnim strujama za smanjenje bola, regeneraciju tkiva i jačanje mišića."
+      "description": "Terapija električnim impulsima za smanjenje bola, podršku oporavku tkiva i jačanje mišića."
     }
   },
   "certificates": {
@@ -97,7 +119,9 @@
   "testimonials": {
     "title": "Šta kažu naši klijenti",
     "subtitle": "Pravi rezultati, pravi ljudi",
-    "googleCta": "Pogledaj sve recenzije na Google-u"
+    "googleCta": "Pogledaj sve recenzije na Google-u",
+    "reviewCount": "{count, plural, one {# recenzija} few {# recenzije} other {# recenzija}}",
+    "reviewSource": "Google recenzije"
   },
   "instagram": {
     "title": "Pratite nas",
@@ -117,9 +141,402 @@
   "footer": {
     "tagline": "Vaš put ka zdravlju počinje ovde.",
     "copyright": "© {year} Move & Muscle Therapy. Sva prava zadržana.",
-    "address": "Đorđa Tomašević 245, Čačak"
+    "address": "Đorđa Tomašević 245, Čačak",
+    "servicesTitle": "Usluge",
+    "contactTitle": "Kontakt"
   },
   "whatsapp": {
     "tooltip": "Zakaži putem WhatsApp-a"
+  },
+  "servicePage": {
+    "home": "Početna",
+    "services": "Usluge",
+    "aboutTitle": "O tretmanu",
+    "forWhomTitle": "Kome je namenjeno",
+    "stepsTitle": "Kako izgleda tretman",
+    "therapistsTitle": "Ko radi tretman",
+    "faqTitle": "Česta pitanja",
+    "relatedTitle": "Povezane usluge",
+    "ctaTitle": "Zakažite tretman u Čačku",
+    "ctaText": "Pišite nam na WhatsApp ili pozovite i dogovorićemo termin koji vam odgovara.",
+    "book": "Zakaži putem WhatsApp-a",
+    "call": "Pozovi",
+    "disclaimer": "Tretmani ne zamenjuju lekarski pregled i dijagnozu. Ako imate jake ili nove tegobe, prvo se obratite lekaru.",
+    "massageTypesTitle": "Vrste masaže"
+  },
+  "servicePages": {
+    "chiropractic": {
+      "name": "Kiropraktika",
+      "metaTitle": "Kiropraktika Čačak – tretman kičme i zglobova",
+      "metaDescription": "Kiropraktika u Čačku: manuelne tehnike za bol u leđima, vratu i zglobovima. Move & Muscle Therapy, Đorđa Tomašević 245. Zakažite putem WhatsApp-a.",
+      "h1": "Kiropraktika u Čačku",
+      "lead": "Bol u leđima, vratu ili zglobovima često potiče od ukočenih segmenata i napetih mišića. Kiropraktičkim i manuelnim tehnikama radimo na tome da se pokret vrati, a bol smanji.",
+      "about": [
+        "Kiropraktički tretman obuhvata mobilizaciju i manipulaciju kičme i perifernih zglobova: kontrolisane, precizne pokrete kojima se povećava pokretljivost segmenta koji je ukočen ili bolan. Uz to se po potrebi radi i na mekim tkivima, mišićima, tetivama i fasciji.",
+        "Tretman ne počinje odmah manipulacijom. Prvo razgovaramo o tegobama i proveravamo pokretljivost i držanje tela, pa tek onda biramo tehnike. Kada manipulacija nije prikladna, koristimo blaže manuelne tehnike."
+      ],
+      "forWhom": [
+        "Bol u donjem delu leđa i lumbalni sindrom",
+        "Bol i ukočenost vrata, glavobolje koje polaze od vrata",
+        "Bol između lopatica i ukočenost grudnog dela kičme",
+        "Smanjena pokretljivost ramena, kuka ili drugih zglobova",
+        "Napetost i bol posle dugog sedenja ili fizičkog napora"
+      ],
+      "steps": [
+        "Razgovor o tegobama, ranijim povredama i načinu života",
+        "Procena držanja tela i pokretljivosti kičme i zglobova",
+        "Tretman manuelnim tehnikama prilagođenim vašem stanju",
+        "Preporuke za vežbe i svakodnevne navike posle tretmana"
+      ],
+      "faq": [
+        {
+          "q": "Da li je kiropraktički tretman bolan?",
+          "a": "Većina ljudi tretman doživljava kao prijatan ili blago neprijatan. Zvuk „pucketanja“ pri manipulaciji je normalan i nije znak povrede. Tokom tretmana stalno proveravamo kako se osećate."
+        },
+        {
+          "q": "Koliko tretmana je potrebno?",
+          "a": "Zavisi od tegobe i od toga koliko dugo traje. Nekome je dovoljno nekoliko tretmana, a kod hroničnih problema obično kombinujemo tretman sa vežbama. Posle prve procene dobićete jasnu preporuku."
+        },
+        {
+          "q": "Kada kiropraktika nije preporučljiva?",
+          "a": "Kod skorašnjih preloma, izražene osteoporoze, tumora, upala ili neuroloških simptoma (trnjenje, slabost u rukama ili nogama) manipulacija se ne radi. Zato na početku pitamo za vaše zdravstveno stanje, a po potrebi vas upućujemo lekaru."
+        }
+      ]
+    },
+    "manualTherapy": {
+      "name": "Manuelna terapija",
+      "metaTitle": "Manuelna terapija Čačak – leđa, vrat i zglobovi",
+      "metaDescription": "Manuelna terapija u Čačku: mobilizacija zglobova, rad na mišićima i fasciji, tretman okidačkih tačaka. Individualan pristup u Move & Muscle Therapy.",
+      "h1": "Manuelna terapija u Čačku",
+      "lead": "Manuelna terapija je tretman rukama, usmeren na zglobove, mišiće i fasciju. Cilj je da se smanji bol, opusti napeto tkivo i vrati normalan obim pokreta.",
+      "about": [
+        "U manuelnu terapiju spadaju mobilizacija zglobova, miofascijalne tehnike, rad na okidačkim (trigger) tačkama i istezanje mekih tkiva. Svaku tehniku biramo prema tome šta procena pokaže, a ne po unapred zadatom šablonu.",
+        "Manuelnu terapiju često kombinujemo sa kineziterapijom, dry needlingom ili flossingom, da bi efekat tretmana duže trajao i da biste između tretmana i sami radili na oporavku."
+      ],
+      "forWhom": [
+        "Bol u leđima i vratu",
+        "Ukočenost zglobova i smanjen obim pokreta",
+        "Bolne, napete tačke u mišićima",
+        "Oporavak posle sportskih povreda i istegnuća",
+        "Tegobe nastale dugim sedenjem ili jednoličnim pokretima na poslu"
+      ],
+      "steps": [
+        "Razgovor: gde boli, od kada i pri kojim pokretima",
+        "Testovi pokretljivosti i palpacija mišića i zglobova",
+        "Tretman odabranim manuelnim tehnikama",
+        "Vežbe i saveti za rad kod kuće"
+      ],
+      "faq": [
+        {
+          "q": "Koja je razlika između manuelne terapije i masaže?",
+          "a": "Masaža je usmerena pre svega na mišiće. Manuelna terapija uključuje i rad na zglobovima i fasciji, uz procenu pre tretmana i ciljane tehnike za konkretan problem."
+        },
+        {
+          "q": "Da li mi treba snimak pre tretmana?",
+          "a": "Najčešće ne. Ako imate snimke ili nalaze, ponesite ih. Ako tokom procene primetimo nešto što traži dodatnu dijagnostiku, uputićemo vas lekaru."
+        },
+        {
+          "q": "Koliko često se dolazi na tretman?",
+          "a": "Na početku obično jednom do dva puta nedeljno, a zatim ređe, kako se stanje popravlja. Tačan plan dobijate posle prve procene."
+        }
+      ]
+    },
+    "kinesitherapy": {
+      "name": "Kineziterapija",
+      "metaTitle": "Kineziterapija Čačak – vežbe za oporavak",
+      "metaDescription": "Kineziterapija u Čačku: individualni program terapijskih vežbi posle povreda, kod bola u leđima i lošeg držanja tela. Luka Tomić, kineziterapeut.",
+      "h1": "Kineziterapija u Čačku",
+      "lead": "Kineziterapija je lečenje pokretom. Kroz pažljivo odabrane vežbe vraćamo snagu, pokretljivost i kontrolu pokreta, da bi se bol smanjio i da se problem ne bi vraćao.",
+      "about": [
+        "Program vežbi pravimo na osnovu procene: šta vas boli, koji pokreti su ograničeni, gde nedostaje snage ili stabilnosti. Vežbe se rade pod nadzorom, uz korekciju tehnike, a opterećenje postepeno raste.",
+        "Deo programa dobijate i za rad kod kuće. Upravo redovno vežbanje između tretmana pravi najveću razliku u oporavku."
+      ],
+      "forWhom": [
+        "Oporavak posle povreda zglobova, mišića i tetiva",
+        "Rehabilitacija posle operacija, uz saglasnost lekara",
+        "Hroničan bol u leđima i vratu",
+        "Loše držanje tela i posturalni problemi",
+        "Sportisti koji se posle povrede vraćaju treningu"
+      ],
+      "steps": [
+        "Procena pokretljivosti, snage i držanja tela",
+        "Postavljanje ciljeva i plana vežbi",
+        "Vežbe pod nadzorom, uz korekciju tehnike",
+        "Program za vežbanje kod kuće i praćenje napretka"
+      ],
+      "faq": [
+        {
+          "q": "Da li mogu da dođem odmah posle operacije?",
+          "a": "Rehabilitaciju posle operacije počinjemo kada to odobri vaš lekar. Ponesite otpusnu listu i preporuke hirurga, da bismo program uskladili sa njima."
+        },
+        {
+          "q": "Šta da obučem?",
+          "a": "Udobnu sportsku odeću u kojoj možete slobodno da se krećete."
+        },
+        {
+          "q": "Koliko traje rehabilitacija?",
+          "a": "Zavisi od povrede i cilja. Napredak pratimo na svakom dolasku i program prilagođavamo kako se stanje menja."
+        }
+      ]
+    },
+    "dryNeedling": {
+      "name": "Dry needling",
+      "metaTitle": "Dry needling Čačak – tretman okidačkih tačaka",
+      "metaDescription": "Dry needling u Čačku: tretman bolnih okidačkih tačaka u mišićima tankim sterilnim iglama. Radi ga sertifikovani Dry Needling Master terapeut.",
+      "h1": "Dry needling u Čačku",
+      "lead": "Dry needling je tehnika kojom se tankim sterilnim iglama deluje na okidačke (trigger) tačke, zategnute i bolne čvoriće u mišićima. Koristi se za smanjenje bola i opuštanje mišića.",
+      "about": [
+        "Igla se uvodi direktno u zategnuti deo mišića. Često se pri tome javlja kratak lokalni trzaj mišića, posle kojeg napetost popušta. Za razliku od akupunkture, dry needling se zasniva na anatomiji i proceni mišićno-skeletnog sistema.",
+        "Tretman radi Luka Tomić, koji ima sertifikate Dry Needling Nivo 1 i 2 i zvanje Dry Needling Master terapeut (Physioverse Academy). Dry needling najčešće kombinujemo sa manuelnom terapijom i vežbama."
+      ],
+      "forWhom": [
+        "Bol u vratu i ramenima, napetost trapeznog mišića",
+        "Bol u donjem delu leđa i gluteusu",
+        "Teniski i golferski lakat",
+        "Bolne tačke u mišićima kod sportista i rekreativaca",
+        "Glavobolje koje polaze od napetosti vrata"
+      ],
+      "steps": [
+        "Procena i pronalaženje okidačkih tačaka",
+        "Dezinfekcija kože i postavljanje tankih sterilnih igala",
+        "Kratak rad iglom u ciljanom mišiću",
+        "Istezanje ili vežbe posle tretmana"
+      ],
+      "faq": [
+        {
+          "q": "Da li dry needling boli?",
+          "a": "Ubod se uglavnom jedva oseti. Kada igla dođe do okidačke tačke, može se javiti kratak trzaj ili osećaj grča, koji brzo prolazi."
+        },
+        {
+          "q": "Kakav je osećaj posle tretmana?",
+          "a": "Dan-dva posle tretmana mišić može biti bolan, slično kao posle treninga. To je očekivano i prolazi samo od sebe."
+        },
+        {
+          "q": "Ko ne bi trebalo da radi dry needling?",
+          "a": "Obavezno nam recite ako ste trudni, ako koristite lekove protiv zgrušavanja krvi, imate poremećaj koagulacije, infekciju kože na mestu tretmana ili strah od igala. Tada biramo drugu tehniku."
+        }
+      ]
+    },
+    "hijama": {
+      "name": "Hidžama",
+      "metaTitle": "Hidžama Čačak – terapija mokrim kupingom",
+      "metaDescription": "Hidžama u Čačku: tradicionalna terapija mokrim kupingom, uz razgovor o zdravstvenom stanju pre tretmana. Sertifikovan terapeut, Move & Muscle Therapy.",
+      "h1": "Hidžama u Čačku",
+      "lead": "Hidžama je tradicionalna terapija mokrim kupingom. Na kožu se postavljaju vakuumske čašice, zatim se prave plitki površinski zarezi i čašice se ponovo postavljaju.",
+      "about": [
+        "Hidžama ima dugu tradiciju u mnogim kulturama. Ljudi joj se najčešće obraćaju zbog napetosti i bola u mišićima leđa i vrata i zbog osećaja opuštenosti posle tretmana.",
+        "Luka Tomić je završio edukaciju za hidžama terapiju (Hidžama Centar Holistic, Beograd). Pre tretmana razgovaramo o vašem zdravstvenom stanju, jer hidžama nije za svakoga, i ne zamenjuje lečenje kod lekara."
+      ],
+      "forWhom": [
+        "Napetost i bol u mišićima leđa, vrata i ramena",
+        "Osećaj ukočenosti posle dužeg sedenja ili napora",
+        "Osobe koje žele tradicionalni tretman, uz prethodni razgovor o zdravstvenom stanju"
+      ],
+      "steps": [
+        "Razgovor o zdravstvenom stanju i lekovima koje koristite",
+        "Priprema i dezinfekcija kože",
+        "Postavljanje čašica, plitki zarezi i ponovno postavljanje čašica",
+        "Obrada kože i saveti za negu posle tretmana"
+      ],
+      "faq": [
+        {
+          "q": "Ko ne bi trebalo da radi hidžamu?",
+          "a": "Hidžama se ne preporučuje u trudnoći, kod anemije, poremećaja zgrušavanja krvi, uz lekove protiv zgrušavanja, kod infekcija kože i nekih hroničnih bolesti. Zato je razgovor pre tretmana obavezan."
+        },
+        {
+          "q": "Da li ostaju tragovi?",
+          "a": "Da. Okrugli tragovi od čašica i sitni zarezi obično prolaze za nekoliko dana do dve nedelje."
+        },
+        {
+          "q": "Koja je razlika između hidžame i cupping terapije?",
+          "a": "Kod hidžame se na koži prave plitki zarezi. Cupping terapija koristi samo vakuumske čašice, bez zareza."
+        }
+      ]
+    },
+    "cupping": {
+      "name": "Cupping terapija",
+      "metaTitle": "Cupping terapija Čačak – vakuumske čašice",
+      "metaDescription": "Cupping terapija u Čačku: vakuumske čašice bez zareza na koži za opuštanje mišića i smanjenje napetosti. Move & Muscle Therapy.",
+      "h1": "Cupping terapija u Čačku",
+      "lead": "Cupping terapija koristi vakuumske čašice koje podižu kožu i mišiće. Za razliku od hidžame, na koži se ne prave zarezi.",
+      "about": [
+        "Čašice mogu da stoje na jednom mestu ili da se pomeraju preko nauljene kože, kao vrsta masaže. Podizanje tkiva pomaže da se mišići opuste i da se smanji osećaj napetosti.",
+        "Luka Tomić ima sertifikat za cupping terapiju lokomotornog sistema (Physioverse Academy), a cupping radi i Slobodan Živković Žile. Često ga kombinujemo sa masažom ili manuelnom terapijom."
+      ],
+      "forWhom": [
+        "Napetost i bol u mišićima leđa, vrata i ramena",
+        "Oporavak posle treninga i fizičkog napora",
+        "Osećaj ukočenosti i zategnutosti mišića",
+        "Kao dodatak masaži ili manuelnoj terapiji"
+      ],
+      "steps": [
+        "Kratak razgovor i provera stanja kože",
+        "Postavljanje čašica, statično ili uz pomeranje po koži",
+        "Kombinacija sa masažom ili istezanjem, po potrebi",
+        "Saveti za period posle tretmana"
+      ],
+      "faq": [
+        {
+          "q": "Da li cupping boli?",
+          "a": "Ne bi trebalo. Oseća se zatezanje kože, a jačinu vakuuma prilagođavamo tako da vam bude prijatno."
+        },
+        {
+          "q": "Zašto ostaju tragovi?",
+          "a": "Okrugli tragovi nastaju zbog podizanja tkiva i pucanja sitnih kapilara. Bezbolni su i obično nestaju za nekoliko dana do dve nedelje."
+        },
+        {
+          "q": "Ko ne bi trebalo da radi cupping?",
+          "a": "Recite nam ako ste trudni, koristite lekove protiv zgrušavanja krvi, imate poremećaj koagulacije, oštećenu ili upaljenu kožu ili proširene vene na mestu tretmana."
+        }
+      ]
+    },
+    "flossing": {
+      "name": "Flossing terapija",
+      "metaTitle": "Flossing terapija Čačak – pokretljivost i oporavak",
+      "metaDescription": "Flossing terapija u Čačku: elastična kompresivna traka oko zgloba ili mišića uz aktivne pokrete. Za ukočene zglobove, sportske povrede i oporavak.",
+      "h1": "Flossing terapija u Čačku",
+      "lead": "Flossing je tehnika u kojoj se elastična gumena traka čvrsto obmota oko zgloba ili mišića, a zatim se izvode pokreti. Posle kratkog vremena traka se skida.",
+      "about": [
+        "Kompresija i pokret istovremeno deluju na mišiće, fasciju i zglob. Mnogi posle tretmana osećaju veću pokretljivost i manje bola. Jedna primena traje kratko, najčešće do dva minuta.",
+        "Flossing koristimo kao deo šireg tretmana, zajedno sa manuelnom terapijom i vežbama, posebno kod sportista i kod ukočenih zglobova."
+      ],
+      "forWhom": [
+        "Ukočen skočni zglob, koleno, lakat ili rame",
+        "Oporavak posle uganuća i sportskih povreda",
+        "Smanjena pokretljivost pred trening",
+        "Napetost mišića podlaktice, potkolenice i natkolenice"
+      ],
+      "steps": [
+        "Procena pokretljivosti zgloba ili mišića",
+        "Obmotavanje elastične trake uz odgovarajuću kompresiju",
+        "Aktivni i pasivni pokreti sa trakom",
+        "Skidanje trake i ponovna provera pokretljivosti"
+      ],
+      "faq": [
+        {
+          "q": "Da li je flossing neprijatan?",
+          "a": "Kompresija je čvrsta i koža može da pobledi, ali se traka brzo skida. Ako osetite trnjenje ili jak bol, traka se skida odmah."
+        },
+        {
+          "q": "Ko ne bi trebalo da radi flossing?",
+          "a": "Flossing se ne radi kod problema sa venama i cirkulacijom, tromboze, otvorenih rana, infekcija kože i akutnih upala. Recite nam za ova stanja pre tretmana."
+        },
+        {
+          "q": "Da li mogu da radim flossing sam kod kuće?",
+          "a": "Neke vežbe sa trakom mogu se raditi i samostalno, ali tek kada vam pokažemo pravilnu tehniku i jačinu kompresije."
+        }
+      ]
+    },
+    "massage": {
+      "name": "Masaža",
+      "metaTitle": "Masaža Čačak – terapeutska, sportska i relaks masaža",
+      "metaDescription": "Masaža u Čačku: terapeutska, sportska i relaks masaža, uz mogućnost kombinacije sa cuppingom. Move & Muscle Therapy, Đorđa Tomašević 245.",
+      "h1": "Masaža u Čačku",
+      "lead": "Radimo terapeutsku, sportsku i relaks masažu. Vrstu i jačinu masaže biramo prema vašem cilju: da se bol smanji, da se brže oporavite posle treninga ili da se jednostavno opustite.",
+      "about": [
+        "Terapeutska masaža je usmerena na konkretan problem: bol, napetost ili oporavak posle povrede. Sportska masaža prati trenažni ciklus, priprema telo za napor i pomaže oporavak posle njega. Relaks masaža je mirnija masaža celog tela, za smanjenje stresa i bolji san.",
+        "Masaže rade Luka Tomić i Slobodan Živković Žile. Po potrebi masažu kombinujemo sa cupping terapijom ili istezanjem."
+      ],
+      "forWhom": [
+        "Napetost i bol u leđima, vratu i ramenima",
+        "Oporavak posle treninga i takmičenja",
+        "Stres, umor i loš san",
+        "Ukočenost posle dugog sedenja"
+      ],
+      "steps": [
+        "Kratak razgovor: šta vam smeta i šta očekujete od masaže",
+        "Izbor vrste masaže i jačine pritiska",
+        "Masaža, po potrebi uz cupping ili istezanje",
+        "Saveti za period posle masaže"
+      ],
+      "faq": [
+        {
+          "q": "Koju masažu da izaberem?",
+          "a": "Ako imate konkretan bol ili povredu, izaberite terapeutsku. Ako trenirate, sportsku. Ako želite da se opustite, relaks masažu. Ako niste sigurni, pišite nam i preporučićemo."
+        },
+        {
+          "q": "Da li je masaža bolna?",
+          "a": "Terapeutska i sportska masaža mogu biti jačeg pritiska, ali uvek u granicama koje vam odgovaraju. Relaks masaža je nežna."
+        },
+        {
+          "q": "Šta da radim posle masaže?",
+          "a": "Pijte dovoljno vode i izbegavajte težak trening istog dana, posebno posle dubinske masaže."
+        }
+      ]
+    },
+    "therapeuticMassage": {
+      "name": "Terapeutska masaža",
+      "metaTitle": "Terapeutska masaža Čačak – bol i napetost mišića",
+      "metaDescription": "Terapeutska masaža u Čačku: ciljana dubinska masaža kod bola u leđima i vratu, napetosti mišića i oporavka posle povreda. Move & Muscle Therapy.",
+      "h1": "Terapeutska masaža u Čačku",
+      "lead": "Terapeutska masaža je ciljana, dublja masaža usmerena na konkretan problem: bol u leđima ili vratu, napete mišiće ili oporavak posle povrede.",
+      "about": [
+        "Za razliku od relaks masaže, ovde se radi sporije i dublje, na mišićima i fasciji koji su izvor tegoba. Koriste se tehnike dubinske masaže, rad na okidačkim tačkama i istezanje.",
+        "Pre masaže razgovaramo o tome šta vas muči, a po potrebi je kombinujemo sa cuppingom, dry needlingom ili vežbama."
+      ],
+      "forWhom": [
+        "Bol i napetost u leđima, vratu i ramenima",
+        "Glavobolje koje polaze od napetosti vrata",
+        "Ukočenost posle dugog sedenja",
+        "Oporavak posle istegnuća i drugih povreda mekih tkiva"
+      ],
+      "steps": [
+        "Razgovor o tegobama",
+        "Provera napetosti i bolnih tačaka",
+        "Dubinska masaža ciljanih regija",
+        "Istezanje i saveti za rad kod kuće"
+      ],
+      "faq": [
+        {
+          "q": "Koliko često treba dolaziti?",
+          "a": "Kod akutnih tegoba obično nekoliko tretmana u kraćem razmaku, a zatim po potrebi. Preporuku dobijate posle prvog tretmana."
+        },
+        {
+          "q": "Da li je normalno da posle masaže osećam bol u mišićima?",
+          "a": "Blaga bolnost dan-dva posle dubinske masaže je normalna i prolazi sama od sebe."
+        },
+        {
+          "q": "Kada masaža nije preporučljiva?",
+          "a": "Kod povišene temperature, akutnih upala, infekcija kože, tromboze ili svežih povreda masaža se odlaže. Ako niste sigurni, pitajte nas."
+        }
+      ]
+    },
+    "sportsMassage": {
+      "name": "Sportska masaža",
+      "metaTitle": "Sportska masaža Čačak – priprema i oporavak",
+      "metaDescription": "Sportska masaža u Čačku za sportiste i rekreativce: priprema pred takmičenje i brži oporavak posle treninga. Move & Muscle Therapy.",
+      "h1": "Sportska masaža u Čačku",
+      "lead": "Sportska masaža je namenjena sportistima i rekreativcima. Pomaže da se telo pripremi za napor, a posle treninga ili takmičenja da se mišići brže oporave.",
+      "about": [
+        "Tehnike i jačinu biramo prema tome u kom ste delu sezone: pred takmičenje masaža je kraća i dinamičnija, a u periodu oporavka dublja i sporija. Posebnu pažnju posvećujemo mišićnim grupama koje su u vašem sportu najopterećenije.",
+        "Sportsku masažu rade Slobodan Živković Žile i Luka Tomić. Po potrebi je kombinujemo sa cuppingom, flossingom ili pressure boots tretmanom."
+      ],
+      "forWhom": [
+        "Sportisti pred takmičenje i tokom sezone",
+        "Rekreativci koji redovno treniraju",
+        "Oporavak posle trka, utakmica i napornih treninga",
+        "Napeti i preopterećeni mišići nogu, leđa i ramena"
+      ],
+      "steps": [
+        "Razgovor o sportu, treninzima i rasporedu takmičenja",
+        "Izbor tehnika prema fazi sezone",
+        "Masaža najopterećenijih mišićnih grupa",
+        "Saveti za oporavak i istezanje"
+      ],
+      "faq": [
+        {
+          "q": "Kada je najbolje doći na sportsku masažu?",
+          "a": "Za oporavak, dan posle napornog treninga ili takmičenja. Dubinska masaža se ne radi neposredno pred nastup, pa pred takmičenje dođite ranije."
+        },
+        {
+          "q": "Da li sportska masaža pomaže kod povrede?",
+          "a": "Kod svežih povreda masaža se odlaže. Tada je bolji izbor procena, manuelna terapija ili kineziterapija."
+        },
+        {
+          "q": "Da li je sportska masaža samo za profesionalce?",
+          "a": "Ne. Podjednako je korisna i rekreativcima koji redovno treniraju."
+        }
+      ]
+    }
   }
 }
