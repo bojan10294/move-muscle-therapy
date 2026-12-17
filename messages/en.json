@@ -1,4 +1,8 @@
 {
+  "home": {
+    "metaTitle": "Chiropractic, Massage & Kinesitherapy in Čačak | Move & Muscle Therapy",
+    "metaDescription": "Move & Muscle Therapy in Čačak: chiropractic, manual therapy, kinesitherapy, dry needling, hijama, cupping and massage. Book via WhatsApp or phone."
+  },
   "nav": {
     "about": "About",
     "services": "Services",
@@ -8,10 +12,11 @@
     "book": "Book Now"
   },
   "hero": {
-    "headline": "Your journey to health starts here",
-    "subheadline": "Expert therapeutic services in Čačak — chiropractic, hijama, dry needling, massage, and more.",
+    "headline": "Chiropractic, massage and kinesitherapy in Čačak",
+    "subheadline": "Expert therapeutic services in Čačak: chiropractic, manual therapy, dry needling, hijama, cupping, massage and more.",
     "cta": "Book a session",
-    "services": "Our services ↓"
+    "services": "Our services ↓",
+    "tagline": "Your journey to health starts here"
   },
   "about": {
     "title": "About us",
@@ -28,7 +33,7 @@
       "members": {
         "luka": {
           "name": "Luka Tomić",
-          "role": "MSc, Kinesitherapeut",
+          "role": "MSc in Sport, Kinesitherapist",
           "bio": "Founder of Move & Muscle Therapy. With 8+ years of experience and 10 certifications, he combines dry needling, chiropractic, hijama, electrotherapy, massage and cupping to help patients get rid of pain and regain full mobility — from acute injuries to chronic pain.",
           "tags": [
             "Dry needling",
@@ -57,29 +62,46 @@
   "services": {
     "title": "Our services",
     "subtitle": "Every treatment is tailored to your needs",
+    "more": "Learn more",
+    "chiropractic": {
+      "name": "Chiropractic",
+      "description": "Manual mobilisation and manipulation of the spine and joints for less pain and better mobility."
+    },
+    "manualTherapy": {
+      "name": "Manual therapy",
+      "description": "Hands-on techniques for joints, muscles and fascia that reduce pain and restore mobility."
+    },
+    "kinesitherapy": {
+      "name": "Kinesitherapy",
+      "description": "An individual therapeutic exercise programme for injury recovery, strength and better posture."
+    },
     "dryNeedling": {
       "name": "Dry Needling",
-      "description": "A precise needling technique targeting muscular trigger points to relieve pain, improve mobility and accelerate recovery."
+      "description": "A precise needling technique targeting muscular trigger points to relieve pain, improve mobility and speed up recovery."
     },
-    "hijamaWet": {
-      "name": "Hijama — wet cupping",
-      "description": "Traditional wet cupping therapy that stimulates circulation and supports the body's natural detoxification."
+    "hijama": {
+      "name": "Hijama",
+      "description": "Traditional wet cupping therapy: vacuum cups with small superficial skin incisions."
     },
-    "hijamaDry": {
-      "name": "Hijama — dry cupping",
-      "description": "Dry cupping massage to relax muscles, improve blood flow and release tension."
+    "cupping": {
+      "name": "Cupping therapy",
+      "description": "Vacuum cups without skin incisions to relax muscles, ease tension and improve tissue blood flow."
+    },
+    "flossing": {
+      "name": "Flossing therapy",
+      "description": "An elastic compression band around a joint or muscle during movement, for better mobility and less pain."
     },
     "therapeuticMassage": {
       "name": "Therapeutic massage",
       "description": "Deep-tissue massage targeting specific muscular issues, injuries and chronic pain."
     },
+    "sportsMassage": {
+      "name": "Sports massage",
+      "description": "For athletes and recreational exercisers: preparation before effort and faster recovery after training and competition."
+    },
     "relaxMassage": {
       "name": "Relaxation massage",
-      "description": "A full-body relaxing massage to reduce stress, improve sleep quality and restore energy."
-    },
-    "chiropractic": {
-      "name": "Chiropractic",
-      "description": "Manual spinal and joint manipulation to correct alignment and provide lasting pain relief."
+      "description": "A relaxing full-body massage to reduce stress, improve sleep and restore energy."
     },
     "pressureBoots": {
       "name": "Pressure boots",
@@ -87,7 +109,7 @@
     },
     "electrotherapy": {
       "name": "Electrotherapy",
-      "description": "Electrical stimulation therapy for pain relief, tissue regeneration and muscle strengthening."
+      "description": "Electrical impulse therapy for pain relief, tissue recovery support and muscle strengthening."
     }
   },
   "certificates": {
@@ -97,7 +119,9 @@
   "testimonials": {
     "title": "What our clients say",
     "subtitle": "Real results, real people",
-    "googleCta": "See all reviews on Google"
+    "googleCta": "See all reviews on Google",
+    "reviewCount": "{count, plural, one {# review} other {# reviews}}",
+    "reviewSource": "Google reviews"
   },
   "instagram": {
     "title": "Follow us",
@@ -117,9 +141,402 @@
   "footer": {
     "tagline": "Your journey to health starts here.",
     "copyright": "© {year} Move & Muscle Therapy. All rights reserved.",
-    "address": "Đorđa Tomašević 245, Čačak, Serbia"
+    "address": "Đorđa Tomašević 245, Čačak, Serbia",
+    "servicesTitle": "Services",
+    "contactTitle": "Contact"
   },
   "whatsapp": {
     "tooltip": "Book via WhatsApp"
+  },
+  "servicePage": {
+    "home": "Home",
+    "services": "Services",
+    "aboutTitle": "About the treatment",
+    "forWhomTitle": "Who it's for",
+    "stepsTitle": "What a session looks like",
+    "therapistsTitle": "Who does the treatment",
+    "faqTitle": "Frequently asked questions",
+    "relatedTitle": "Related services",
+    "ctaTitle": "Book a treatment in Čačak",
+    "ctaText": "Message us on WhatsApp or call and we'll find a time that suits you.",
+    "book": "Book via WhatsApp",
+    "call": "Call",
+    "disclaimer": "Treatments do not replace a medical examination and diagnosis. If you have severe or new symptoms, see a doctor first.",
+    "massageTypesTitle": "Types of massage"
+  },
+  "servicePages": {
+    "chiropractic": {
+      "name": "Chiropractic",
+      "metaTitle": "Chiropractic in Čačak – spine and joint treatment",
+      "metaDescription": "Chiropractic in Čačak: manual techniques for back, neck and joint pain. Move & Muscle Therapy, Đorđa Tomašević 245. Book via WhatsApp.",
+      "h1": "Chiropractic in Čačak",
+      "lead": "Back, neck or joint pain often comes from stiff segments and tense muscles. With chiropractic and manual techniques we work to restore movement and reduce pain.",
+      "about": [
+        "Chiropractic treatment includes mobilisation and manipulation of the spine and peripheral joints: controlled, precise movements that increase mobility in a stiff or painful segment. Where needed we also work on the soft tissues, muscles, tendons and fascia.",
+        "Treatment doesn't start with manipulation straight away. We first talk about your symptoms and check your mobility and posture, and only then choose the techniques. When manipulation isn't appropriate, we use gentler manual techniques."
+      ],
+      "forWhom": [
+        "Lower back pain",
+        "Neck pain and stiffness, headaches that start in the neck",
+        "Pain between the shoulder blades and a stiff upper back",
+        "Reduced mobility of the shoulder, hip or other joints",
+        "Tension and pain after long sitting or physical strain"
+      ],
+      "steps": [
+        "A conversation about your symptoms, past injuries and lifestyle",
+        "Assessment of posture and spinal and joint mobility",
+        "Treatment with manual techniques suited to your condition",
+        "Exercise and everyday-habit advice after the session"
+      ],
+      "faq": [
+        {
+          "q": "Does chiropractic treatment hurt?",
+          "a": "Most people find it comfortable or mildly uncomfortable. The \"cracking\" sound during manipulation is normal and not a sign of injury. We keep checking how you feel throughout."
+        },
+        {
+          "q": "How many sessions will I need?",
+          "a": "It depends on the problem and how long you've had it. Some people need only a few sessions; for chronic problems we usually combine treatment with exercise. After the first assessment you'll get a clear recommendation."
+        },
+        {
+          "q": "When is chiropractic not advisable?",
+          "a": "Manipulation isn't done with recent fractures, severe osteoporosis, tumours, inflammation or neurological symptoms (numbness, weakness in the arms or legs). That's why we ask about your health first and refer you to a doctor when needed."
+        }
+      ]
+    },
+    "manualTherapy": {
+      "name": "Manual therapy",
+      "metaTitle": "Manual therapy in Čačak – back, neck and joints",
+      "metaDescription": "Manual therapy in Čačak: joint mobilisation, muscle and fascia work, trigger point treatment. An individual approach at Move & Muscle Therapy.",
+      "h1": "Manual therapy in Čačak",
+      "lead": "Manual therapy is hands-on treatment of the joints, muscles and fascia. The goal is to reduce pain, release tense tissue and restore a normal range of motion.",
+      "about": [
+        "Manual therapy includes joint mobilisation, myofascial techniques, trigger point work and soft-tissue stretching. We choose each technique based on what the assessment shows, not a fixed routine.",
+        "We often combine manual therapy with kinesitherapy, dry needling or flossing, so the effect lasts longer and you can keep working on your recovery between sessions."
+      ],
+      "forWhom": [
+        "Back and neck pain",
+        "Stiff joints and reduced range of motion",
+        "Painful, tense spots in the muscles",
+        "Recovery after sports injuries and strains",
+        "Problems caused by long sitting or repetitive movements at work"
+      ],
+      "steps": [
+        "A conversation: where it hurts, since when and with which movements",
+        "Mobility tests and palpation of muscles and joints",
+        "Treatment with selected manual techniques",
+        "Exercises and advice for home"
+      ],
+      "faq": [
+        {
+          "q": "What's the difference between manual therapy and massage?",
+          "a": "Massage focuses mainly on the muscles. Manual therapy also works on joints and fascia, with an assessment beforehand and targeted techniques for the specific problem."
+        },
+        {
+          "q": "Do I need a scan before treatment?",
+          "a": "Usually not. If you have scans or medical reports, bring them. If the assessment shows something that needs further diagnostics, we'll refer you to a doctor."
+        },
+        {
+          "q": "How often should I come?",
+          "a": "Usually once or twice a week at first, then less often as things improve. You'll get an exact plan after the first assessment."
+        }
+      ]
+    },
+    "kinesitherapy": {
+      "name": "Kinesitherapy",
+      "metaTitle": "Kinesitherapy in Čačak – exercise for recovery",
+      "metaDescription": "Kinesitherapy in Čačak: an individual therapeutic exercise programme after injuries, for back pain and poor posture. Luka Tomić, kinesitherapist.",
+      "h1": "Kinesitherapy in Čačak",
+      "lead": "Kinesitherapy is treatment through movement. With carefully chosen exercises we restore strength, mobility and movement control, so pain eases and the problem doesn't come back.",
+      "about": [
+        "We build the exercise programme from an assessment: what hurts, which movements are limited, and where strength or stability is lacking. Exercises are supervised, technique is corrected, and the load increases gradually.",
+        "You also get part of the programme to do at home. Regular exercise between sessions makes the biggest difference to recovery."
+      ],
+      "forWhom": [
+        "Recovery after joint, muscle and tendon injuries",
+        "Rehabilitation after surgery, with your doctor's approval",
+        "Chronic back and neck pain",
+        "Poor posture and postural problems",
+        "Athletes returning to training after an injury"
+      ],
+      "steps": [
+        "Assessment of mobility, strength and posture",
+        "Setting goals and an exercise plan",
+        "Supervised exercise with technique correction",
+        "A home programme and progress tracking"
+      ],
+      "faq": [
+        {
+          "q": "Can I come straight after surgery?",
+          "a": "We start post-operative rehabilitation once your doctor approves it. Bring your discharge letter and the surgeon's recommendations so we can align the programme with them."
+        },
+        {
+          "q": "What should I wear?",
+          "a": "Comfortable sportswear you can move freely in."
+        },
+        {
+          "q": "How long does rehabilitation take?",
+          "a": "It depends on the injury and the goal. We track progress at every visit and adjust the programme as things change."
+        }
+      ]
+    },
+    "dryNeedling": {
+      "name": "Dry needling",
+      "metaTitle": "Dry needling in Čačak – trigger point treatment",
+      "metaDescription": "Dry needling in Čačak: treatment of painful muscle trigger points with thin sterile needles, by a certified Dry Needling Master Therapist.",
+      "h1": "Dry needling in Čačak",
+      "lead": "Dry needling uses thin sterile needles to treat trigger points, the tight, painful knots in muscles. It is used to reduce pain and relax the muscles.",
+      "about": [
+        "The needle goes directly into the tight part of the muscle. This often causes a brief local twitch, after which the tension eases. Unlike acupuncture, dry needling is based on anatomy and assessment of the musculoskeletal system.",
+        "Treatment is done by Luka Tomić, who holds Dry Needling Level 1 and 2 certificates and the Dry Needling Master Therapist title (Physioverse Academy). We usually combine dry needling with manual therapy and exercise."
+      ],
+      "forWhom": [
+        "Neck and shoulder pain, tension in the trapezius",
+        "Lower back and gluteal pain",
+        "Tennis and golfer's elbow",
+        "Painful muscle spots in athletes and recreational exercisers",
+        "Headaches that start from neck tension"
+      ],
+      "steps": [
+        "Assessment and locating the trigger points",
+        "Skin disinfection and placing thin sterile needles",
+        "Brief needling of the target muscle",
+        "Stretching or exercises after the session"
+      ],
+      "faq": [
+        {
+          "q": "Does dry needling hurt?",
+          "a": "The needle itself is barely felt. When it reaches the trigger point you may feel a short twitch or cramp, which passes quickly."
+        },
+        {
+          "q": "How will I feel afterwards?",
+          "a": "The muscle may be sore for a day or two, much like after a workout. That's expected and goes away on its own."
+        },
+        {
+          "q": "Who shouldn't have dry needling?",
+          "a": "Tell us if you're pregnant, take blood thinners, have a clotting disorder, a skin infection at the treatment site or a fear of needles. In those cases we choose a different technique."
+        }
+      ]
+    },
+    "hijama": {
+      "name": "Hijama",
+      "metaTitle": "Hijama in Čačak – wet cupping therapy",
+      "metaDescription": "Hijama in Čačak: traditional wet cupping therapy, with a talk about your health before treatment. Certified therapist at Move & Muscle Therapy.",
+      "h1": "Hijama in Čačak",
+      "lead": "Hijama is traditional wet cupping therapy. Vacuum cups are placed on the skin, small superficial incisions are made, and the cups are placed again.",
+      "about": [
+        "Hijama has a long tradition in many cultures. People most often come for it because of tension and pain in the back and neck muscles and for the feeling of relaxation after treatment.",
+        "Luka Tomić has completed hijama therapy training (Hidžama Centar Holistic, Belgrade). Before treatment we talk about your health, because hijama is not for everyone and does not replace medical treatment."
+      ],
+      "forWhom": [
+        "Tension and pain in the back, neck and shoulder muscles",
+        "Stiffness after long sitting or strain",
+        "People who want a traditional treatment, after a talk about their health"
+      ],
+      "steps": [
+        "A talk about your health and any medication you take",
+        "Skin preparation and disinfection",
+        "Placing the cups, small incisions and placing the cups again",
+        "Skin care and aftercare advice"
+      ],
+      "faq": [
+        {
+          "q": "Who shouldn't have hijama?",
+          "a": "Hijama isn't recommended during pregnancy, with anaemia, clotting disorders, blood thinners, skin infections and some chronic illnesses. That's why the talk before treatment is mandatory."
+        },
+        {
+          "q": "Will it leave marks?",
+          "a": "Yes. The round cup marks and small incisions usually fade within a few days to two weeks."
+        },
+        {
+          "q": "What's the difference between hijama and cupping therapy?",
+          "a": "Hijama involves small incisions in the skin. Cupping therapy uses only vacuum cups, without incisions."
+        }
+      ]
+    },
+    "cupping": {
+      "name": "Cupping therapy",
+      "metaTitle": "Cupping therapy in Čačak – vacuum cups",
+      "metaDescription": "Cupping therapy in Čačak: vacuum cups without skin incisions to relax muscles and ease tension. Move & Muscle Therapy.",
+      "h1": "Cupping therapy in Čačak",
+      "lead": "Cupping therapy uses vacuum cups that lift the skin and muscles. Unlike hijama, no incisions are made in the skin.",
+      "about": [
+        "The cups can stay in one place or glide over oiled skin as a form of massage. Lifting the tissue helps the muscles relax and eases the feeling of tension.",
+        "Luka Tomić holds a certificate in locomotor-system cupping therapy (Physioverse Academy), and Slobodan Živković Žile also does cupping. We often combine it with massage or manual therapy."
+      ],
+      "forWhom": [
+        "Tension and pain in the back, neck and shoulder muscles",
+        "Recovery after training and physical strain",
+        "Stiff, tight muscles",
+        "As an add-on to massage or manual therapy"
+      ],
+      "steps": [
+        "A short talk and a skin check",
+        "Placing the cups, static or gliding over the skin",
+        "Combined with massage or stretching where needed",
+        "Aftercare advice"
+      ],
+      "faq": [
+        {
+          "q": "Does cupping hurt?",
+          "a": "It shouldn't. You feel the skin being pulled, and we adjust the suction so it stays comfortable."
+        },
+        {
+          "q": "Why does it leave marks?",
+          "a": "The round marks come from lifting the tissue and small capillaries breaking. They're painless and usually fade within a few days to two weeks."
+        },
+        {
+          "q": "Who shouldn't have cupping?",
+          "a": "Tell us if you're pregnant, take blood thinners, have a clotting disorder, damaged or inflamed skin, or varicose veins at the treatment site."
+        }
+      ]
+    },
+    "flossing": {
+      "name": "Flossing therapy",
+      "metaTitle": "Flossing therapy in Čačak – mobility and recovery",
+      "metaDescription": "Flossing therapy in Čačak: an elastic compression band around a joint or muscle combined with active movement. For stiff joints, sports injuries and recovery.",
+      "h1": "Flossing therapy in Čačak",
+      "lead": "Flossing is a technique in which an elastic rubber band is wrapped tightly around a joint or muscle while you move. After a short time the band is removed.",
+      "about": [
+        "Compression and movement act on the muscles, fascia and joint at the same time. Many people feel more mobile and in less pain afterwards. Each application is short, usually up to two minutes.",
+        "We use flossing as part of a wider treatment together with manual therapy and exercise, especially for athletes and stiff joints."
+      ],
+      "forWhom": [
+        "A stiff ankle, knee, elbow or shoulder",
+        "Recovery after sprains and sports injuries",
+        "Limited mobility before training",
+        "Tight forearm, calf and thigh muscles"
+      ],
+      "steps": [
+        "Assessment of joint or muscle mobility",
+        "Wrapping the elastic band with the right compression",
+        "Active and passive movement with the band on",
+        "Removing the band and re-checking mobility"
+      ],
+      "faq": [
+        {
+          "q": "Is flossing uncomfortable?",
+          "a": "The compression is firm and the skin may go pale, but the band comes off quickly. If you feel tingling or strong pain, it's removed straight away."
+        },
+        {
+          "q": "Who shouldn't have flossing?",
+          "a": "Flossing isn't done with vein or circulation problems, thrombosis, open wounds, skin infections or acute inflammation. Tell us about these before treatment."
+        },
+        {
+          "q": "Can I do flossing myself at home?",
+          "a": "Some band exercises can be done on your own, but only once we've shown you the right technique and compression."
+        }
+      ]
+    },
+    "massage": {
+      "name": "Massage",
+      "metaTitle": "Massage in Čačak – therapeutic, sports and relaxation",
+      "metaDescription": "Massage in Čačak: therapeutic, sports and relaxation massage, optionally combined with cupping. Move & Muscle Therapy, Đorđa Tomašević 245.",
+      "h1": "Massage in Čačak",
+      "lead": "We offer therapeutic, sports and relaxation massage. We choose the type and pressure based on your goal: less pain, faster recovery after training, or simply relaxing.",
+      "about": [
+        "Therapeutic massage targets a specific problem: pain, tension or recovery after an injury. Sports massage follows your training cycle, preparing the body for effort and helping it recover afterwards. Relaxation massage is a calmer full-body massage to reduce stress and improve sleep.",
+        "Massages are done by Luka Tomić and Slobodan Živković Žile. Where useful we combine massage with cupping therapy or stretching."
+      ],
+      "forWhom": [
+        "Tension and pain in the back, neck and shoulders",
+        "Recovery after training and competition",
+        "Stress, fatigue and poor sleep",
+        "Stiffness after long sitting"
+      ],
+      "steps": [
+        "A short talk: what bothers you and what you want from the massage",
+        "Choosing the type of massage and pressure",
+        "The massage, with cupping or stretching if needed",
+        "Aftercare advice"
+      ],
+      "faq": [
+        {
+          "q": "Which massage should I choose?",
+          "a": "For a specific pain or injury, choose therapeutic. If you train, sports massage. If you want to relax, relaxation massage. Not sure? Message us and we'll recommend one."
+        },
+        {
+          "q": "Is massage painful?",
+          "a": "Therapeutic and sports massage can use firmer pressure, but always within what's comfortable for you. Relaxation massage is gentle."
+        },
+        {
+          "q": "What should I do after a massage?",
+          "a": "Drink enough water and avoid hard training the same day, especially after a deep massage."
+        }
+      ]
+    },
+    "therapeuticMassage": {
+      "name": "Therapeutic massage",
+      "metaTitle": "Therapeutic massage in Čačak – muscle pain and tension",
+      "metaDescription": "Therapeutic massage in Čačak: targeted deep massage for back and neck pain, muscle tension and recovery after injuries. Move & Muscle Therapy.",
+      "h1": "Therapeutic massage in Čačak",
+      "lead": "Therapeutic massage is a targeted, deeper massage aimed at a specific problem: back or neck pain, tense muscles, or recovery after an injury.",
+      "about": [
+        "Unlike relaxation massage, the work here is slower and deeper, on the muscles and fascia causing the problem. It uses deep-tissue techniques, trigger point work and stretching.",
+        "Before the massage we talk about what's bothering you, and where useful we combine it with cupping, dry needling or exercise."
+      ],
+      "forWhom": [
+        "Pain and tension in the back, neck and shoulders",
+        "Headaches that start from neck tension",
+        "Stiffness after long sitting",
+        "Recovery after strains and other soft-tissue injuries"
+      ],
+      "steps": [
+        "A talk about your symptoms",
+        "Checking for tension and painful spots",
+        "Deep massage of the target areas",
+        "Stretching and advice for home"
+      ],
+      "faq": [
+        {
+          "q": "How often should I come?",
+          "a": "For acute problems, usually a few sessions close together, then as needed. You'll get a recommendation after the first session."
+        },
+        {
+          "q": "Is it normal for my muscles to ache after a massage?",
+          "a": "Mild soreness for a day or two after a deep massage is normal and goes away on its own."
+        },
+        {
+          "q": "When is massage not advisable?",
+          "a": "With a fever, acute inflammation, skin infections, thrombosis or fresh injuries, massage is postponed. If you're not sure, ask us."
+        }
+      ]
+    },
+    "sportsMassage": {
+      "name": "Sports massage",
+      "metaTitle": "Sports massage in Čačak – preparation and recovery",
+      "metaDescription": "Sports massage in Čačak for athletes and recreational exercisers: preparation before competition and faster recovery after training. Move & Muscle Therapy.",
+      "h1": "Sports massage in Čačak",
+      "lead": "Sports massage is for athletes and recreational exercisers. It helps prepare the body for effort and helps the muscles recover faster after training or competition.",
+      "about": [
+        "We choose techniques and pressure based on where you are in the season: before competition the massage is shorter and more dynamic; during recovery it is deeper and slower. We pay special attention to the muscle groups your sport loads the most.",
+        "Sports massage is done by Slobodan Živković Žile and Luka Tomić. Where useful we combine it with cupping, flossing or pressure boots."
+      ],
+      "forWhom": [
+        "Athletes before competition and during the season",
+        "Recreational exercisers who train regularly",
+        "Recovery after races, matches and hard sessions",
+        "Tight, overloaded leg, back and shoulder muscles"
+      ],
+      "steps": [
+        "A talk about your sport, training and competition schedule",
+        "Choosing techniques for your phase of the season",
+        "Massage of the most loaded muscle groups",
+        "Recovery and stretching advice"
+      ],
+      "faq": [
+        {
+          "q": "When is the best time for a sports massage?",
+          "a": "For recovery, the day after a hard session or competition. Deep massage isn't done right before competing, so come earlier before an event."
+        },
+        {
+          "q": "Does sports massage help with an injury?",
+          "a": "With fresh injuries massage is postponed. An assessment, manual therapy or kinesitherapy is the better choice then."
+        },
+        {
+          "q": "Is sports massage only for professionals?",
+          "a": "No. It's just as useful for recreational exercisers who train regularly."
+        }
+      ]
+    }
   }
 }

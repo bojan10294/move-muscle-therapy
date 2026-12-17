@@ -1,5 +1,5 @@
 import { useTranslations } from "next-intl";
-import { MapPin, Phone, Clock, MessageCircle, ExternalLink } from "lucide-react";
+import { MapPin, Phone, Clock, ExternalLink } from "lucide-react";
 import SectionWrapper from "@/components/ui/SectionWrapper";
 import WhatsAppIcon from '../ui/WhatsAppIcon';
 

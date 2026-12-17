@@ -1,13 +1,13 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import { useTranslations } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
 import { Menu, X } from "lucide-react";
 import Image from "next/image";
 import LanguageSwitcher from "@/components/ui/LanguageSwitcher";
 import ThemeToggle from "@/components/ui/ThemeToggle";
-
-const WHATSAPP_URL = "https://wa.me/381616898101";
+import { usePathname } from "@/i18n/navigation";
+import { WHATSAPP_URL } from "@/lib/site";
 
 const navIds = ["about", "services", "certificates", "testimonials", "contact"] as const;
 
@@ -48,15 +48,27 @@ export default function Header() {
     return () => document.removeEventListener("mousedown", handleClick);
   }, []);
 
-  const scrollTo = (id: string) => {
+  const locale = useLocale();
+  const pathname = usePathname();
+  const isHome = pathname === "/";
+  const homeHref = locale === "sr" ? "/" : `/${locale}`;
+  // Real links so they work from service pages and are crawlable; on the home page we scroll smoothly.
+  const sectionHref = (id: string) => `${homeHref}#${id}`;
+
+  const handleNav = (e: React.MouseEvent<HTMLAnchorElement>, id: string) => {
     setMenuOpen(false);
-    document.getElementById(id)?.scrollIntoView({ behavior: "smooth" });
+    if (!isHome) return;
+    const el = document.getElementById(id);
+    if (!el) return;
+    e.preventDefault();
+    el.scrollIntoView({ behavior: "smooth" });
+    history.replaceState(null, "", `#${id}`);
   };
 
   return (
     <header className="sticky top-0 z-50 border-b border-slate-100 bg-surface/90 backdrop-blur-sm dark:border-slate-800 dark:bg-slate-900/90">
       <div className="mx-auto flex h-[72px] max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
-        <a href="#">
+        <a href={homeHref} aria-label="Move & Muscle Therapy">
           <Image
             src="/images/mmtherapy-logo.png"
             alt="Move & Muscle Therapy"
@@ -69,17 +81,18 @@ export default function Header() {
 
         <nav className="hidden items-center gap-6 md:flex" aria-label="Main navigation">
           {navIds.map((id) => (
-            <button
+            <a
               key={id}
-              onClick={() => scrollTo(id)}
+              href={sectionHref(id)}
+              onClick={(e) => handleNav(e, id)}
               className={`text-sm font-medium transition-colors ${
-                active === id
+                isHome && active === id
                   ? "text-teal-600 dark:text-teal-400"
                   : "text-slate-600 hover:text-teal-600 dark:text-slate-300 dark:hover:text-teal-400"
               }`}
             >
               {t(id)}
-            </button>
+            </a>
           ))}
         </nav>
 
@@ -113,13 +126,14 @@ export default function Header() {
         <div className="border-t border-slate-100 bg-white px-4 pb-4 dark:border-slate-800 dark:bg-slate-900 md:hidden">
           <nav className="flex flex-col gap-1" aria-label="Mobile navigation">
             {navIds.map((id) => (
-              <button
+              <a
                 key={id}
-                onClick={() => scrollTo(id)}
+                href={sectionHref(id)}
+                onClick={(e) => handleNav(e, id)}
                 className="rounded-lg px-3 py-2 text-left text-sm font-medium text-slate-700 hover:bg-slate-50 hover:text-teal-600 dark:text-slate-300 dark:hover:bg-slate-800 dark:hover:text-teal-400"
               >
                 {t(id)}
-              </button>
+              </a>
             ))}
             <a
               href={WHATSAPP_URL}

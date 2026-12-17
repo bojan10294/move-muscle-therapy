@@ -1,33 +1,8 @@
 import { useTranslations } from "next-intl";
-import {
-  Zap,
-  Droplets,
-  Wind,
-  HandHeart,
-  Waves,
-  Bone,
-  Activity,
-  Bolt,
-  type LucideIcon,
-} from "lucide-react";
 import SectionWrapper from "@/components/ui/SectionWrapper";
 import ServiceCard from "@/components/ui/ServiceCard";
-
-type ServiceDef = {
-  icon: LucideIcon;
-  key: "dryNeedling" | "hijamaWet" | "hijamaDry" | "therapeuticMassage" | "relaxMassage" | "chiropractic" | "pressureBoots" | "electrotherapy";
-};
-
-const SERVICE_DEFS: ServiceDef[] = [
-  { icon: Bone, key: "chiropractic" },
-  { icon: Droplets, key: "hijamaWet" },
-  { icon: Wind, key: "hijamaDry" },
-  { icon: Zap, key: "dryNeedling" },
-  { icon: HandHeart, key: "therapeuticMassage" },
-  { icon: Waves, key: "relaxMassage" },
-  { icon: Activity, key: "pressureBoots" },
-  { icon: Bolt, key: "electrotherapy" },
-];
+import { services, serviceHref } from "@/lib/data/services";
+import { serviceIcons } from "@/lib/serviceIcons";
 
 export default function Services() {
   const t = useTranslations("services");
@@ -48,14 +23,18 @@ export default function Services() {
         </div>
 
         <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-          {SERVICE_DEFS.map(({ icon, key }) => (
-            <ServiceCard
-              key={key}
-              icon={icon}
-              name={t(`${key}.name`)}
-              description={t(`${key}.description`)}
-            />
-          ))}
+          {services
+            .filter((s) => s.onHome)
+            .map((s) => (
+              <ServiceCard
+                key={s.key}
+                icon={serviceIcons[s.icon]}
+                name={t(`${s.key}.name`)}
+                description={t(`${s.key}.description`)}
+                href={serviceHref(s)}
+                moreLabel={t("more")}
+              />
+            ))}
         </div>
       </div>
     </SectionWrapper>
